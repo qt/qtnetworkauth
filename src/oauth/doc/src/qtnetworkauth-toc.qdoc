@@ -9,7 +9,8 @@
 
     \list
     \li \l {OAuth 2.0 Overview}{Overview}
+    \li \l {OAuth2 HTTP method alternatives}{HTTP Method Alternatives}
     \li \l {Qt OAuth2 Browser Support}{Browser Support}
     \li \l {Qt Network Authorization Security Considerations}{Security Considerations}
-\endlist
+    \endlist
 */
